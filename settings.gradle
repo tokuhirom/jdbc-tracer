@@ -1,5 +1,0 @@
-rootProject.name = 'jdbc-tracer-root'
-
-include ':jdbc-tracer-core'
-
-project(':jdbc-tracer-core').projectDir = "$rootDir/jdbc-tracer-core" as File

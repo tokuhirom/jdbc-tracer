@@ -2,7 +2,7 @@
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/me.geso.jdbctracer/jdbc-tracer-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/me.geso.jdbctracer/jdbc-tracer-core)
 [![javadoc.io](https://javadocio-badges.herokuapp.com/me.geso.jdbctracer/jdbc-tracer-core/badge.svg)](https://javadocio-badges.herokuapp.com/me.geso.jdbctracer/jdbc-tracer-core)
-[![Build Status](https://travis-ci.org/tokuhirom/jdbc-tracer.svg?branch=master)](https://travis-ci.org/tokuhirom/jdbc-tracer)
+[![CI](https://github.com/tokuhirom/jdbc-tracer/actions/workflows/ci.yml/badge.svg)](https://github.com/tokuhirom/jdbc-tracer/actions/workflows/ci.yml)
 
 jdbc-tracer is a JDBC driver, which provides hook points to trace all queries.
 
@@ -50,6 +50,14 @@ JDBC url with prepared statement listener:
 ## Install
 
 You can install this library from maven central.
+
+## Development
+
+    ./gradlew build
+
+Gradle needs JDK 17 or later to run; the library itself is compiled for Java 8.
+
+Publishing a GitHub release runs `.github/workflows/release.yml`, which publishes the release tag (e.g. `0.1.2`) to Maven Central through the Central Portal. It needs the `MAVEN_CENTRAL_USERNAME`, `MAVEN_CENTRAL_PASSWORD`, `GPG_KEY_ID`, `GPG_PRIVATE_KEY` and `GPG_PASSWORD` secrets.
 
 ## License
 
